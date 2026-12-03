@@ -8,7 +8,7 @@ fi
 
 # default arch and version
 MAJOR="9.9.0"
-MINOR="2216"
+MINOR="87AE"
 ARCH="amd64"
 
 # download
