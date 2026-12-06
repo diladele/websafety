@@ -8,7 +8,7 @@ fi
 
 # install web safety core daemons
 MAJOR="9.9.0"
-MINOR="A51B"
+MINOR="0415"
 ARCH="amd64"
 
 # download
